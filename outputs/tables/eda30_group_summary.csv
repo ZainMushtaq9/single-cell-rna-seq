@@ -1,0 +1,4 @@
+group,n_genes,mean_expr,median_expr,frac_cells_expressing_median
+all genes,322,2.069,1.769,0.665
+marker panel,36,0.599,0.423,0.161
+top 300 variable,300,2.128,1.848,0.688

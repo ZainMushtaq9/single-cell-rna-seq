@@ -1,0 +1,6 @@
+cluster,n_cells,putative_type,set_score,second_score,top_marker_gene
+0,253,T cell,1.141,0.278,CD3D
+1,123,Monocyte,2.425,0.255,LYZ
+2,64,NK cell,2.676,0.692,NKG7
+3,6,Platelet,6.455,0.623,PPBP
+4,54,B cell,1.533,0.329,HLA-DRA
